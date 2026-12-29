@@ -1,0 +1,13 @@
+name: Spacing bench interface
+description: Report an interaction or layout failure
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Interaction and expected result
+    validations:
+      required: true
+  - type: input
+    id: width
+    attributes:
+      label: Viewport width, input method and motion
