@@ -1,0 +1,3 @@
+# Provenance
+
+The official public Framer [Glyph Dept listing](https://www.framer.com/marketplace/templates/glyph-dept/) was consulted only for broad specimen-site hierarchy and oversized editorial typography. No template was downloaded, copied, remixed or licensed. No brand identity, fonts, illustration, code, marketing copy or artwork from the reference is present. This project is an independently written static fictional specimen with four original invented abstract marks, original diagrams and original text. No foundry or Framer affiliation, print fabrication advice, font package or commercial claims are implied.
