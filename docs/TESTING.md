@@ -1,0 +1,5 @@
+# Verification
+
+The dependency-free Node suite checks every four-by-four ordered pair, ten offsets and five targets. For 800 settings, an independent oracle marks unit-length columns occupied by each interval, uses first/last occupied columns to recover signed clearance, counts shared columns and scans every admissible origin to find the first satisfying all seven rows. It checks 5,600 row comparisons plus aggregated distance, overlap and target count. Separate tests cover opening, compressed pairs, higher targets, half-open touching, validation, undo and bounded history.
+
+The hosted Chromium suite tests 1280, 768, 390 and 320 CSS pixels under standard/reduced motion. It verifies actual field values, initial and draft-only display, touch or Apply, actual SVG x positions and overlap bars, keyboard row inspection, recommendation staging, high target application, undo, independent mark choices, reset, no horizontal overflow, local-only requests, image loading and custom 404. Report actual hosted success only after GitHub verifies the exact source.
