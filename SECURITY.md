@@ -1,0 +1,3 @@
+# Security
+
+Report potential vulnerabilities privately where repository reporting is available. Do not share secrets, personal records or exploit details in public issues. The static project accepts only bounded authored mark IDs and numeric controls, operates entirely in memory, and uses same-origin content security policy. SVG elements and text are constructed with DOM APIs and runtime data is limited to known fields. No external scripts, analytics, accounts or forms. Workflow actions are pinned; tests include actual browser isolation and input checks. Contributors should preserve these constraints.
