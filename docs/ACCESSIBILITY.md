@@ -1,0 +1,3 @@
+# Accessibility
+
+The site has semantic navigation, a skip link, labelled native selects and ranges, native buttons, explicit focus indicators and a status region. The row inspector is keyboard-operable and its coordinates are exposed in text. Overlap coloring is backed by numeric area and per-row receipts. The SVG includes an image description and the ledger provides all seven rows. Draft values, applied settings and recommendation are clearly separated. Mobile users retain the same control order and exact measurements; the layout stacks at narrow widths. Reduced-motion removes interface transitions. The eight browser journeys are a verification contract rather than an accessibility certification.
