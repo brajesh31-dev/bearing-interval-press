@@ -6,7 +6,7 @@
 
 ## Contents
 
-- [Intended live site](https://brajesh31-dev.github.io/bearing-interval-press/)
+- [Live site](https://brajesh31-dev.github.io/bearing-interval-press/)
 - [Mark archive](site/archive.html)
 - [Spacing bench](site/lab.html)
 - [Exact model](docs/MODEL.md)
@@ -61,3 +61,9 @@ The independent occupancy oracle covers all 800 supported settings with 5,600 ro
 ## Scope and reuse
 
 The marks are not real fonts, commercial brands or a kerning engine for actual typography. The signed distances describe this simplified ordered pair geometry only; the geometric recommendation is not a judgment of visual balance. The editorial hierarchy is broadly informed by a public marketplace listing, but independently implemented. No licensed asset, template copy, account service, sale or actual print-production guidance is present. No license grant or package/release publication is asserted.
+
+## Verified live checkpoint — 2026-12-29
+
+Source commit [3241d30](https://github.com/brajesh31-dev/bearing-interval-press/commit/3241d30b5f4224091cf7b2e6a6a0cee2c83e6295) matched all 32 frozen files (45,827 bytes). [Pages verify and deploy](https://github.com/brajesh31-dev/bearing-interval-press/actions/runs/52580358044) and [CodeQL](https://github.com/brajesh31-dev/bearing-interval-press/actions/runs/52580357963) both succeeded. Hosted Node passed six tests; Chromium passed all eight viewport/motion combinations (1280, 768, 390, 320 px × standard/reduced). CodeQL logs report 4/4 JavaScript files and 2/2 Actions files scanned, with both result uploads successful. Independent verification of the uploaded model additionally covered 800 settings, 5,600 row comparisons, 8,000 potential offsets and a 32-entry undo bound.
+
+Directly on the deployed site, the opening Crown/Gate receipt was min 1, overlap 0, 7/7 rows; offset 3 gave min −2, overlap 5, 1/7, and SVG overlap widths 44/44/22 at the corresponding rows. Inspection showed row 2 half-open intervals [0,6) and [4,9). Target 4 recommended and applied offset 9, yielding min 4, zero overlap and 7/7. Undo restored the previous proof, and Reset restored the opening pair. Fork/Step at offset 3 and target 2 gave min −1, overlap 2, 1/7 and recommendation 6. All five public canonical pages and custom 404 rendered; original cover loaded; no page-origin console error or tested horizontal overflow. Repository had only `main`, no open pull requests or issues, and zero displayed code, dependency, malware or secret alerts at this checkpoint. These are tested observations, not a guarantee of security or fitness for real font production.
